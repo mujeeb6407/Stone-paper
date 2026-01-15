@@ -1,0 +1,5 @@
+Player Name: Mujeeb Ur e
+User Wins: 4
+Computer Wins: 0
+Choices Made: Stone Stone Scissors Paper Stone 
+Thank you for playing!
